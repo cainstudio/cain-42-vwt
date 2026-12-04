@@ -1,0 +1,6 @@
+{
+ "schema": "cain42.vwt.verification.v1",
+ "command": "python3 -I verify_vwt_offline.py <bundle>",
+ "exit": 0,
+ "output": "413/413 checks passed\n"
+}
