@@ -3,7 +3,6 @@
  "study": "vwt",
  "files": {
   "VWT_PUBLIC_SUMMARY.md": "e4b68e1bd25b3b985d681cf598646c997eb106f784748ef5ed24f6194304117c",
-  "verify_vwt_offline.py": "f73551c8e9423745aa1d8d6182b777eb70ad48398d63ca965628162fd467868a",
   "VWT_VERIFICATION_RESULTS.json": "24cd189a62a18c85886cd7a927e4a6e41081a016c4e1b63857879ab7129d2d13",
   "VWT_TAMPER_RESULTS.json": "bd125b32ad4a149ff4f7c31a8e976a6f803aef5434b64f7ef2fe298ffb3f14e3",
   "VWT_NEXT_PLAN.md": "6d125804c14af89dfd711b9035237282b71e1dd9cae60590c71fbcac6a41b20b",
@@ -48,5 +47,5 @@
   "v1/VWT_WORLDS.json": "9f1050ab23dfdae1e593b90e55dc1edd42b4f25df954ea6c47d6a2148d8945ea",
   "v1/VWT_RUN_REPORT.json": "90fd0622fb4efbc255afa1518c8f0c6d633aa8833f7b34df9abb86cf86f9c61c"
  },
- "count": 45
+ "count": 44
 }
